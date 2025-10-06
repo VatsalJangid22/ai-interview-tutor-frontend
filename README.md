@@ -1,16 +1,53 @@
-# React + Vite
+# 🤖 AI Interview Tutor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**AI Interview Tutor** is a smart web platform that helps users prepare for interviews using **Artificial Intelligence**.  
+It analyzes resumes, understands job profiles, and generates **custom interview questions, notes, and interactive AI chat** — all personalized for each user.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🧭 Overview
 
-## React Compiler
+This project demonstrates a full-stack **AI-integrated interview preparation system** with:
+- Secure **JWT-based authentication**
+- Resume upload and **vector embedding** storage in **QdrantDB**
+- **Groq AI API** for LLM-based content generation
+- Interactive **AI chat** that understands user resumes
+- **Dockerized backend** for easy deployment
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+It’s designed as a showcase of practical AI + web integration and backend engineering skills.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ⚙️ Key Features
+
+### 🔐 Authentication
+- User registration, login, logout with **JWT-based session management**
+- Protected routes and token validation middleware
+
+### 📄 Resume Intelligence
+- Upload resume (PDF)
+- Resume is parsed and embedded using **vector embeddings**
+- Stored in **QdrantDB** for contextual AI interactions
+
+### 🧠 AI-Powered Capabilities
+- Generates **interview questions** based on resume and job role
+- Creates **concise, role-specific notes**
+- Offers **AI chat** with context from user’s own resume
+- Powered by **Groq AI API** (LLM)
+
+### 💬 Chat with AI
+- Users can ask questions about their resume, role, or interview preparation
+- AI retrieves semantic context from embeddings to give personalized answers
+
+---
+
+## 🧩 Tech Stack
+
+| Layer | Technologies |
+|-------|---------------|
+| **Frontend** | React (Vite), Tailwind CSS, Axios |
+| **Backend** | Node.js, Express.js |
+| **Database** | MongoDB (User data), QdrantDB (Vector embeddings) |
+| **AI/LLM** | Groq AI API |
+| **Auth** | JWT |
+| **Deployment** | Docker, Render (Backend), Render (Frontend) |
